@@ -1,0 +1,14 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local maintenance & private files
+PROJECT_MAINTENANCE.md
+local-samples/
+.env
+.env.*
+*.key
+*.pem
+*recovery*
